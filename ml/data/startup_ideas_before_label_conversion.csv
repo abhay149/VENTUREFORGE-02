@@ -1,0 +1,21 @@
+idea,target_market,budget_inr,stage,business_model,label,source
+A local marketplace for college students to buy and sell used textbooks,College students in India,100000,idea,commission,needs_validation,synthetic_demo
+An app connecting local farmers directly with urban consumers,Urban consumers and farmers in India,500000,prototype,commission,promising_hypothesis,synthetic_demo
+A subscription platform for personalized fitness plans,Working adults in India,200000,idea,subscription,needs_validation,synthetic_demo
+A platform offering affordable online tutoring for school students,School students in India,300000,prototype,commission,promising_hypothesis,synthetic_demo
+A mobile app that guarantees customers will earn money,General consumers,50000,idea,advertising,needs_validation,synthetic_demo
+A food waste collection platform connecting restaurants with charities,Restaurants and charities in India,250000,prototype,commission,promising_hypothesis,synthetic_demo
+An online store selling generic phone accessories,Smartphone users in India,1000000,idea,product_sales,needs_validation,synthetic_demo
+A SaaS tool that automates invoices for small businesses,Small businesses in India,400000,prototype,subscription,promising_hypothesis,synthetic_demo
+A healthcare app diagnosing every disease with complete accuracy,General patients,100000,idea,subscription,needs_validation,synthetic_demo
+A platform helping apartment residents find trusted domestic services,Apartment residents in India,350000,prototype,commission,promising_hypothesis,synthetic_demo
+A social network with no defined target audience or revenue model,General internet users,100000,idea,advertising,needs_validation,synthetic_demo
+A cybersecurity monitoring service for small companies,Small and medium businesses,800000,prototype,subscription,promising_hypothesis,synthetic_demo
+A delivery startup promising instant delivery everywhere without logistics partners,General consumers,50000,idea,delivery_fee,needs_validation,synthetic_demo
+A regional language learning app for job seekers,Job seekers in India,300000,prototype,freemium,promising_hypothesis,synthetic_demo
+A generic news app with no differentiation from established competitors,General readers,500000,idea,advertising,needs_validation,synthetic_demo
+A waste sorting service with contracts from residential communities,Apartment communities in India,600000,prototype,service_fee,promising_hypothesis,synthetic_demo
+A startup promising guaranteed investment returns without risk,Individual investors,100000,idea,commission,needs_validation,synthetic_demo
+A cloud inventory management tool for small retailers,Small retailers in India,450000,prototype,subscription,promising_hypothesis,synthetic_demo
+A marketplace requiring millions of users immediately but having no acquisition plan,General consumers,50000,idea,advertising,needs_validation,synthetic_demo
+A repair booking platform for home appliances with verified technicians,Urban households in India,400000,prototype,commission,promising_hypothesis,synthetic_demo

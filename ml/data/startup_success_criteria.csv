@@ -1,0 +1,14 @@
+dimension,dimension_weight,criterion,criterion_weight,global_weight,rank
+Finanacial performance (FP),0.43,Profitability,0.3,0.13,1
+Finanacial performance (FP),,Sales turnover,0.22,0.09,5
+Finanacial performance (FP),,Return on investment (ROI),0.26,0.11,2
+Finanacial performance (FP),,Market share,0.23,0.1,3
+Non-finanacial performance (NFP),0.25,Customer satisfaction,0.23,0.06,9
+Non-finanacial performance (NFP),,Customer retention,0.22,0.06,10
+Non-finanacial performance (NFP),,Firm reputation,0.21,0.05,11
+Non-finanacial performance (NFP),,Development of Intellectual Property,0.16,0.04,13
+Non-finanacial performance (NFP),,Owner's expectations,0.18,0.05,12
+Growth (GO),0.32,Turnover growth,0.26,0.08,6
+Growth (GO),,Profit growth,0.3,0.1,4
+Growth (GO),,Market share growth,0.23,0.07,7
+Growth (GO),,Progress growth,0.2,0.06,8

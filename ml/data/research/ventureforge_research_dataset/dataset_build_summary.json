@@ -1,0 +1,10 @@
+{
+  "source_file": "data/research/yc_company_records_clean.csv",
+  "output_file": "data/research/ventureforge_research_dataset/startup_research_dataset.csv",
+  "records": 6226,
+  "records_with_descriptions": 6171,
+  "records_with_existing_labels": 0,
+  "records_with_label_evidence": 0,
+  "outcome_labels_assigned_by_this_script": 0,
+  "important_limit": "Company status is preserved as source data but is not converted into a startup success/failure label."
+}

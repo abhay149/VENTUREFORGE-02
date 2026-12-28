@@ -1,0 +1,103 @@
+company_name,description,website,batch,industry,status,source_url,collected_at,normalized_name
+Weave,AI-assisted professional networking.,http://weave.in,Summer 2014,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,weave
+Castle,Block bots & bad behavior,https://castle.io,Winter 2016,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,castle
+Assembly,Create remarkable client experiences,https://www.assembly.com,Winter 2018,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,assembly
+Pulse,We're crowdsourced Gartner so IT executives can learn directly from…,https://www.pulse.qa,Winter 2018,B2B,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pulse
+Nova,Digital subscriptions that delight investors.,https://novahq.com,Summer 2018,Fintech,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nova
+Eden,Building Clinical Superintelligence.,https://edenmed.com,Summer 2018,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,eden
+Avo,Fixing data quality in product analytics.,https://www.avo.app/,Winter 2019,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,avo
+Landed,Generative AI for frontline worker hiring,https://www.gotlanded.com,Winter 2019,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,landed
+Pave,"Plan, communicate, and benchmark your compensation in real-time.",https://pave.com,Summer 2020,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pave
+Glimpse,Glimpse is the system of action for CPG retail operations,https://tryglimpse.com/,Summer 2020,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,glimpse
+Gather,Building a better way to meet online.,https://www.gather.town/,Summer 2019,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,gather
+Partnered,The network where sales teams connect to share customer introductions.,https://partnered.com,Winter 2021,B2B,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,partnered
+Nimbus,Nimbus reduces Datadog costs by more than 60% without Manual Effort,https://nimbus.dev,Winter 2021,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nimbus
+Tilt,Bringing the joy of cycling to millions of Indians,https://tilt.bike/,Winter 2021,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,tilt
+FitHub,The one-stop shop for healthy products,https://www.fithub.com.co,Winter 2021,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fithub
+Clear,The unbiased AI and data layer for skin health.,https://getclearapp.com/,Winter 2021,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,clear
+Flux,Cross border Payments infrastructure for internet businesses and…,https://iflux.app,Winter 2021,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,flux
+Reframe,App to help people quit or cut back on alcohol use,https://www.joinreframeapp.com/,Summer 2021,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,reframe
+Forage,Payments powering people,http://www.joinforage.com,Summer 2021,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,forage
+Apollo,The card that rewards you with stock,https://www.withapollo.com/,Summer 2021,Fintech,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,apollo
+Pillar,A white-label care enablement platform,https://withpillar.com,Summer 2021,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pillar
+Atlas,"Operating system for restaurants, focusing on Southeast Asia",https://atlas.kitchen,Summer 2021,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,atlas
+Payflow,A mobile app. It allows employees to get paid their salary on-demand.,https://www.payflow.es/,Summer 2021,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,payflow
+Apollo,Payments & Loyalty Infrastructure,https://www.apollofirst.xyz/,Winter 2022,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,apollo
+Arc,Banking & Funding for Startups,https://www.joinarc.com/,Winter 2022,Fintech,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,arc
+Scout,The smart testing platform that unlocks digital health at home.,http://scouthealth.com,Winter 2022,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,scout
+Pursuit,Turnkey co-ownership & management of properties,https://www.pursuit-properties.com/,Winter 2022,Real Estate and Construction,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pursuit
+Atlas,Modern customer support platform replacement for Intercom and Zendesk,https://atlas.so,Winter 2022,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,atlas
+Nash,All in one finance platform for borderless businesses in Africa,https://getnashglobal.com/,Winter 2022,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nash
+Rally,Agentic User Research Infrastructure,https://www.rallyuxr.com/,Winter 2022,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,rally
+Blink,Build fully functional apps with AI.,https://blink.new,Winter 2022,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,blink
+Mono,Embedded finance infrastructure for LatAm enterprises.,https://mono.la,Winter 2022,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,mono
+Magic,Pay by Bank Platform,https://www.joinmagic.com/,Summer 2022,Fintech,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,magic
+Dialect,"AI copilot for forms, questionnaires & RFX",https://www.usedialect.com,Summer 2022,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,dialect
+Chariot,A payment network connecting nonprofits to the $326B in DAFs,https://givechariot.com/,Summer 2022,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,chariot
+Hedgehog,Building robotic mushroom farms,http://hedgehogfoods.com,Summer 2022,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,hedgehog
+Feather,Voice AI,https://featherhq.com,Summer 2022,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,feather
+Pigeon,"AI-powered document automation: collect, review, extract, and sync.",https://www.pigeondocuments.com/,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pigeon
+Lume,Speed up customer implementation with AI,https://www.lume.ai,Winter 2023,B2B,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,lume
+Ohm,Ohm helps engineering teams accelerate hardware development & testing.,https://www.ohm.ai,Winter 2023,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,ohm
+Haven,AI workforce for property management,https://www.usehaven.ai/,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,haven
+Pylon,The Agentic Support Platform purpose-built for B2B.,https://usepylon.com/?utm_source=bookface&utm_medium=referral&utm_campaign=pylon-profile,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pylon
+Scout,"Scout is an AI news aggregator that turns your role, industry, and…",https://thedailyscout.com,Winter 2023,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,scout
+Metal,Metal is an AI-driven operating system for fundraising,http://www.metal.so,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,metal
+Flint,Personalized learning built for schools,http://flintk12.com/,Summer 2023,Education,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,flint
+Glide,"Crypto Deposits, Wallet Funding, and Pay-with-crypto Infra",https://buildwithglide.com,Summer 2023,B2B,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,glide
+Tempo,"Visual Editor for React, powered by AI",https://www.tempo.new,Summer 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,tempo
+Lantern,Postgres vector database extension to build AI applications,http://lantern.dev,Winter 2024,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,lantern
+Scout,AI insights for consumer products,https://cpgscout.ai/,Winter 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,scout
+Fuse,AI-powered workflow automation for US healthcare providers.,http://www.fuseinsight.com,Summer 2024,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fuse
+Dime,Dime automates administrative busywork at healthcare clinics,https://www.dimehealth.ai/,Winter 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,dime
+Conduit,AI Agents for Hospitality,https://conduit.ai/,Winter 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,conduit
+Shepherd,Every student's personalized learning assistant,https://www.shepherd.study,Winter 2024,Education,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,shepherd
+Miru,Config Management for Robotics,https://www.mirurobotics.com,Summer 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,miru
+Sage Care,Automating home care agency operations with AI,https://sagecare.ai,Summer 2024,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,sage care
+Tandem,AI-native office leasing broker,https://tandemspace.com/,Summer 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,tandem
+Pulse,Production-grade unstructured document extraction,https://www.runpulse.com/,Summer 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pulse
+Haystack,Replay real customer journeys against every change before you ship,https://haystack.sh/,Summer 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,haystack
+Blaze,Agentic Finance for your Life and Business,https://blaze.money,Summer 2024,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,blaze
+Henry,Automating Deal Decks for Commercial Real Estate Brokers,http://www.henry.ai,Summer 2024,Real Estate and Construction,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,henry
+Alex,The Cursor for Xcode,https://alexcodes.app,Fall 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,alex
+Struct,Struct keeps prod running,https://struct.ai,Fall 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,struct
+Laminar,Enterprise systems delivery without the turbulence.,https://laminar.com,Fall 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,laminar
+Freestyle,The AI Assistant for Gmail,https://freestyle.ai/yc,Fall 2024,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,freestyle
+Scout,AI-powered student information system for K-12 schools,https://scoutforschools.com/,Winter 2025,Education,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,scout
+Weave,AI to understand and then route engineering work,https://weaveos.com,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,weave
+Ladder,AI personal assistant for in-home sales,https://ladderai.com,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,ladder
+Paragon,The AI Growth Engine for Industrials,https://www.runparagon.com,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,paragon
+Rally,Financial OS for Modern Fleets,https://www.getrally.com/,Winter 2025,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,rally
+Candor,Protect your data and stop insider risk,https://candor.security/,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,candor
+Mesh,Eliminating accrual spreadsheets for faster month-end,http://www.usemesh.com,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,mesh
+Artifact,"An Collaborative, AI-native IDE for Hardware Engineers",https://www.artifact.engineer/,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,artifact
+Bloom,Build and share mobile apps in seconds,https://bloom.diy/,Spring 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,bloom
+Almond,A dual-arm robot built for physical AI.,https://almond.bot/,Spring 2025,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,almond
+Orchid,A personal EA in your iMessage,https://orchid.ai,Spring 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,orchid
+Theorem,Program verification so even your systems engineers can vibecode,https://theorem.dev,Spring 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,theorem
+sieve,AI + human review to solve data cleaning - accessible via API or Excel,https://usesieve.com/,Spring 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,sieve
+Autumn,The people-intelligence company.,https://autumn.ai,Winter 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,autumn
+Hera,AI Motion Designer,https://hera.video/,Summer 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,hera
+Parse,Build an API to interact with any website.,https://parse.bot,Fall 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,parse
+Nexus,We help non-technical teams build AI agents without engineers,https://agent.nexus,Fall 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nexus
+Aspect,Intelligent media storage for creative teams.,https://aspect.inc,Fall 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,aspect
+Prism,AI-native recruiting agency,https://tryprism.com/,Spring 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,prism
+Narrative,AI Video Editor,http://www.usenarrative.ai,Fall 2025,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,narrative
+Rivet,Explore dozens of design directions with your agent,https://rivet.design/,Fall 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,rivet
+Origin,AI and Data for Cancer Therapeutics,https://origin.bio/,Winter 2026,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,origin
+Axis,An AI Copilot for Trading Desks,https://axisanalysis.com,Winter 2026,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,axis
+Fern,RL environments for robotics companies,https://fern.bot,Winter 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fern
+Reframe,"AI-native, hardware procurement marketplace",http://usereframe.ai,Winter 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,reframe
+Balance,Full-Stack AI Accounting,https://getbalance.ai,Winter 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,balance
+Remix,Social media content auto-generated with your existing data,https://remix.re,Winter 2026,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,remix
+Cardinal,Revenue Agents for GTM teams,https://trycardinal.com,Winter 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,cardinal
+Parrot,Agentic operating system for auto repair shops,https://www.useparrot.com/,Spring 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,parrot
+Hyper,Company brain that powers your AI employees,https://heyhyper.ai,Spring 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,hyper
+HERA,We make sure every factory in the world builds without mistakes.,https://www.manufacturingintelligence.org,Summer 2026,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,hera
+Mosaic,Defining the frontier of multiplayer AI.,https://mosaic.inc,Summer 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,mosaic
+Nori,"The most capable American-made humanoid robot for $1,688",http://norirobotics.com,Summer 2026,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nori
+Palisade,AI that finds and fixes OS-level vulnerabilities across device fleets,https://palisade-ai.com/,Summer 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,palisade
+Latent,Catch wrong LLM answers before your customers do,http://runlatent.ai/,Fall 2026,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,latent
+Asim,Enable robots to operate safely in the real world.,https://www.asim-group.com,Fall 2026,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,asim
+Decent,Your health plan should get better year-round. Not just once a year.,https://decent.com,Fall 2026,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,decent
+Lark,AI agents that automate workflows for distributors,https://larkagents.com,Fall 2026,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,lark

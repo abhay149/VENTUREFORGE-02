@@ -1,0 +1,31 @@
+# Python environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Model artifacts
+ml/artifacts/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Mac and editors
+.DS_Store
+.vscode/

@@ -1,0 +1,56 @@
+company_name,description,website,batch,industry,status,source_url,collected_at,normalized_name
+Acunote,,http://acunote.com,Winter 2011,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,acunote
+Fithub,,http://fithub.com,Winter 2010,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fithub
+RoboHR,,http://robohr.com,Summer 2009,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,robohr
+AdThrow,,http://adthrow.com,Summer 2009,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,adthrow
+Stackq,,http://stackq.com,Summer 2009,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,stackq
+Spaces Life,,http://spaceslife.com,Winter 2009,Real Estate and Construction,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,spaces life
+PetaSales,,http://,Winter 2009,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,petasales
+Job Alchemist,,http://jobalchemist.com,Summer 2008,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,job alchemist
+Precognate,,http://precognate.com,Summer 2008,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,precognate
+PlayReader,,http://playreader.com,Summer 2008,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,playreader
+Insoshi,,http://insoshi.com,Winter 2008,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,insoshi
+BitSample,,https://www.ycombinator.com/companies/bitsample,Winter 2008,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,bitsample
+Meetyu,,http://meetyu.com,Summer 2007,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,meetyu
+Eivod,,http://eivod.com,Summer 2007,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,eivod
+Biographicon,,http://biographicon.com,Summer 2007,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,biographicon
+Thinkature,,http://thinkature.com,Summer 2006,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,thinkature
+Simmery,,http://simmery.com,Summer 2005,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,simmery
+Mixed Media Labs,,https://www.ycombinator.com/companies/mixed-media-labs,Winter 2010,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,mixed media labs
+Grid,,http://,Summer 2012,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,grid
+BrainTripping,,https://braintripping.com,Summer 2012,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,braintripping
+FanHero,,https://fanhero.com/,Summer 2013,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fanhero
+Apollo Health,,http://apollo.com,Summer 2015,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,apollo health
+Paribus,,https://ramp.com/,Summer 2015,Fintech,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,paribus
+Vote.org,,http://www.vote.org,Summer 2016,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,vote.org
+Prism Labs,,https://www.ycombinator.com/companies/prism-labs,Summer 2017,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,prism labs
+ThereCraft,,https://therecraft.com,Summer 2017,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,therecraft
+Mind Emulation Foundation,,https://mindemulation.org/,Winter 2018,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,mind emulation foundation
+Satchel,,https://satchel.com/,Summer 2018,Fintech,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,satchel
+Volk Wireless,,http://volkfi.com,Winter 2019,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,volk wireless
+Docbot,,https://www.docbot.co,Winter 2019,Healthcare,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,docbot
+Excepgen,,http://www.excepgen.com,Winter 2019,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,excepgen
+Hey Healthcare,,https://andrewcoyle.com/health-tech.html,Summer 2019,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,hey healthcare
+Bayes,,http://bayes.com,Summer 2019,B2B,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,bayes
+Lightwell,,https://lightwell.pro/,Summer 2019,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,lightwell
+Boost Biomes,,http://boostbiomes.com,Summer 2019,Industrials,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,boost biomes
+Holy Grail,,https://www.holygrail.ai,Summer 2019,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,holy grail
+Laguna,,https://withlaguna.com,Winter 2020,Real Estate and Construction,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,laguna
+Nugget,,https://www.ycombinator.com/companies/nugget,Winter 2020,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,nugget
+Snapboard,,https://snapboard.io,Winter 2020,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,snapboard
+Yoneda Research,,https://www.y0n3da.xyz/,Winter 2020,Healthcare,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,yoneda research
+Biocogniv,,http://biocogniv.com,Summer 2020,Healthcare,Acquired,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,biocogniv
+Pesto,,https://www.getpesto.com/,Winter 2021,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,pesto
+Galaxy,,https://launchpointhq.com,Winter 2021,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,galaxy
+Laminate,,https://www.uselaminate.com,Winter 2023,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,laminate
+Demospace,,https://www.demospace.ai,Winter 2023,B2B,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,demospace
+Plutis,,https://plutis.io,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,plutis
+Tagsafe,,http://www.tagsafe.io,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,tagsafe
+Vellum,,https://www.vellum.ai/,Winter 2023,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,vellum
+Lifelike,,https://lifelike.app/,Summer 2023,Consumer,Inactive,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,lifelike
+Fractal Labs,,https://fractal-labs.gg/,Winter 2024,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,fractal labs
+Overeasy,,https://overeasy.sh/,Summer 2024,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,overeasy
+Operand,,https://www.operand.com/,Winter 2025,B2B,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,operand
+neoncoral,,http://neoncoral.inc,Spring 2025,Consumer,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,neoncoral
+Efference,,https://efference.ai,Fall 2025,Industrials,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,efference
+Andustry,,http://andustry.com/,Spring 2026,Fintech,Active,https://yc-oss.github.io/api/companies/all.json,2026-10-23T18:38:29.847953+00:00,andustry

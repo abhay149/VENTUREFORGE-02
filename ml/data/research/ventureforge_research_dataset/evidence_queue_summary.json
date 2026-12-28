@@ -1,0 +1,9 @@
+{
+  "input_records": 6226,
+  "records_with_descriptions": 6171,
+  "records_missing_descriptions": 55,
+  "records_reviewed": 0,
+  "records_with_independent_evidence": 0,
+  "success_failure_labels_created": 0,
+  "output": "data/research/ventureforge_research_dataset/evidence_review_queue.csv"
+}

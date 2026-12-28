@@ -1,0 +1,21 @@
+company_name,requested_url,final_url,http_status,check_result,checked_at_utc
+Bun,https://bun.sh,https://bun.sh/,200,responded,2026-10-23T18:43:11.586951+00:00
+Powerdocs,https://powerdocs.so,https://www.powerdocs.so/,200,responded,2026-10-23T18:43:12.739654+00:00
+MetricWire,http://metricwire.com,https://metricwire.com/,200,responded,2026-10-23T18:43:14.442633+00:00
+Peer,https://peer-freight.com,https://www.peer-freight.com/,200,responded,2026-10-23T18:43:17.440655+00:00
+EdotEnv,https://edotenv.com,https://edotenv.com/,200,responded,2026-10-23T18:43:18.901665+00:00
+Reforged Labs,https://reforgedlabs.com/,https://reforgedlabs.com/,200,responded,2026-10-23T18:43:20.607477+00:00
+DeepMark,https://www.deepmark.me,https://www.deepmark.me/,200,responded,2026-10-23T18:43:21.823982+00:00
+Pincites,https://www.pincites.com/,https://www.filevine.com/platform/lois-for-word/,200,responded,2026-10-23T18:43:25.731961+00:00
+Thread,http://thread.com,,,request_error: ConnectionError,2026-10-23T18:43:29.112516+00:00
+Kalibrr,https://www.kalibrr.com,https://www.kalibrr.com/home,200,responded,2026-10-23T18:43:30.817810+00:00
+Realm,http://realm.io,https://www.mongodb.com/docs/atlas/device-sdks/deprecation/,200,responded,2026-10-23T18:43:35.031888+00:00
+Oma Care,https://www.omacare.com,https://www.omacare.com/,200,responded,2026-10-23T18:43:38.197474+00:00
+Draftwise,https://www.draftwise.com/,https://www.draftwise.com/,200,responded,2026-10-23T18:43:39.823500+00:00
+SpadeWorks,https://www.spadeworks.co,,,request_error: ConnectionError,2026-10-23T18:43:41.282145+00:00
+Pangea.app,https://www.pangea.app,https://www.pangea.app/,200,responded,2026-10-23T18:43:42.342915+00:00
+Nara,https://trynara.com,https://trynara.com/,404,http_error,2026-10-23T18:43:43.703547+00:00
+Explorex,https://explorex.co,https://explorex.co/,200,responded,2026-10-23T18:43:45.094039+00:00
+SuperTokens,https://supertokens.com,https://supertokens.com/,200,responded,2026-10-23T18:43:47.442603+00:00
+GiveMeTap,http://givemetap.com,https://www.givemetap.com/,200,responded,2026-10-23T18:43:49.005652+00:00
+"SpaceFlow Technologies, Inc.",https://spaceflow.tech,https://spaceflow.tech/,200,responded,2026-10-23T18:43:51.031549+00:00
